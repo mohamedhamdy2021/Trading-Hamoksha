@@ -1,12 +1,12 @@
 {
-    "balance": 1464.6162549750975,
+    "balance": 1463.0319946143613,
     "positions": {
         "EURUSD=X": null,
         "GBPUSD=X": null,
         "USDJPY=X": "SELL",
         "USDCHF=X": "SELL",
         "AUDUSD=X": null,
-        "USDCAD=X": "SELL",
+        "USDCAD=X": null,
         "NZDUSD=X": "SELL",
         "GBPJPY=X": null,
         "EURJPY=X": null,
@@ -14,7 +14,7 @@
         "AUDNZD=X": "SELL",
         "EURCHF=X": "BUY",
         "GBPCHF=X": "BUY",
-        "CADJPY=X": "BUY",
+        "CADJPY=X": null,
         "GC=F": "SELL"
     },
     "entry_prices": {
@@ -23,7 +23,7 @@
         "USDJPY=X": 161.3699951171875,
         "USDCHF=X": 0.828220009803772,
         "AUDUSD=X": 0.0,
-        "USDCAD=X": 1.421679973602295,
+        "USDCAD=X": 0.0,
         "NZDUSD=X": 0.5965163707733154,
         "GBPJPY=X": 0.0,
         "EURJPY=X": 0.0,
@@ -31,7 +31,7 @@
         "AUDNZD=X": 1.1984599828720093,
         "EURCHF=X": 0.937969982624054,
         "GBPCHF=X": 1.0923800468444824,
-        "CADJPY=X": 111.82499694824219,
+        "CADJPY=X": 0.0,
         "GC=F": 3515.39990234375
     },
     "history": {
@@ -785,6 +785,16 @@
                 "P/L": 0.33,
                 "Status": "\ud83d\udfe2 WIN",
                 "Time": "2026-11-02 09:01"
+            },
+            {
+                "Type": "SELL",
+                "Entry": 1.421679973602295,
+                "Exit": 1.4452500343322754,
+                "Gross_PnL": -1.66,
+                "Fees": 0.2,
+                "P/L": -1.76,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-17 09:14"
             }
         ],
         "NZDUSD=X": [
@@ -2001,6 +2011,16 @@
                 "P/L": -0.1,
                 "Status": "\ud83d\udd34 LOSS",
                 "Time": "2026-11-19 08:41"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 111.82499694824219,
+                "Exit": 112.13099670410156,
+                "Gross_PnL": 0.27,
+                "Fees": 0.2,
+                "P/L": 0.17,
+                "Status": "\ud83d\udfe2 WIN",
+                "Time": "2026-12-17 09:14"
             }
         ],
         "GC=F": [
