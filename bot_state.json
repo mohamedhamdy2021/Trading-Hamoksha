@@ -1,8 +1,8 @@
 {
-    "balance": 1462.148739836456,
+    "balance": 1461.948739836456,
     "positions": {
         "EURUSD=X": null,
-        "GBPUSD=X": null,
+        "GBPUSD=X": "BUY",
         "USDJPY=X": "SELL",
         "USDCHF=X": "SELL",
         "AUDUSD=X": null,
@@ -14,12 +14,12 @@
         "AUDNZD=X": null,
         "EURCHF=X": "BUY",
         "GBPCHF=X": "BUY",
-        "CADJPY=X": null,
+        "CADJPY=X": "BUY",
         "GC=F": "SELL"
     },
     "entry_prices": {
         "EURUSD=X": 0.0,
-        "GBPUSD=X": 0.0,
+        "GBPUSD=X": 1.2792631387710571,
         "USDJPY=X": 161.3699951171875,
         "USDCHF=X": 0.828220009803772,
         "AUDUSD=X": 0.0,
@@ -31,7 +31,7 @@
         "AUDNZD=X": 0.0,
         "EURCHF=X": 0.937969982624054,
         "GBPCHF=X": 1.0923800468444824,
-        "CADJPY=X": 0.0,
+        "CADJPY=X": 112.62300109863281,
         "GC=F": 3515.39990234375
     },
     "history": {
