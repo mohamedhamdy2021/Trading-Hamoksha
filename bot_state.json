@@ -1,5 +1,5 @@
 {
-    "balance": 1462.2252135297013,
+    "balance": 1460.326865260309,
     "positions": {
         "EURUSD=X": null,
         "GBPUSD=X": "BUY",
@@ -11,8 +11,8 @@
         "GBPJPY=X": null,
         "EURJPY=X": "SELL",
         "EURGBP=X": "SELL",
-        "AUDNZD=X": null,
-        "EURCHF=X": "BUY",
+        "AUDNZD=X": "SELL",
+        "EURCHF=X": null,
         "GBPCHF=X": "BUY",
         "CADJPY=X": null,
         "GC=F": "SELL"
@@ -28,8 +28,8 @@
         "GBPJPY=X": 0.0,
         "EURJPY=X": 172.83599853515625,
         "EURGBP=X": 0.839900016784668,
-        "AUDNZD=X": 0.0,
-        "EURCHF=X": 0.937969982624054,
+        "AUDNZD=X": 1.2094700336456299,
+        "EURCHF=X": 0.0,
         "GBPCHF=X": 1.0923800468444824,
         "CADJPY=X": 0.0,
         "GC=F": 3515.39990234375
@@ -1717,6 +1717,16 @@
                 "P/L": 0.23,
                 "Status": "\ud83d\udfe2 WIN",
                 "Time": "2026-08-14 16:32"
+            },
+            {
+                "Type": "BUY",
+                "Entry": 0.937969982624054,
+                "Exit": 0.9220399856567383,
+                "Gross_PnL": -1.7,
+                "Fees": 0.2,
+                "P/L": -1.8,
+                "Status": "\ud83d\udd34 LOSS",
+                "Time": "2026-12-30 07:29"
             }
         ],
         "GBPCHF=X": [
